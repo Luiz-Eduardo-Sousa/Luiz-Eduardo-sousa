@@ -1,43 +1,29 @@
-<h1 align="center">Hey 👋What's Up?<br> I'm an academic of analysis and development of systems. Studying last year at UniBrasil university.</h1>
+# Olá, eu sou o Luiz Eduardo Sousa 👋
 
-###
+**Analista de Suporte de TI | Desenvolvedor Front-end Vue.js**
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=linux,js,ts,nodejs,vue,nuxt,vuetify,tailwind,git,php,laravel," />
-</div>
+Formado em Análise e Desenvolvimento de Sistemas pela UniBrasil (2025). Trabalho com suporte técnico N1 — atendimento a usuários, Microsoft 365, Linux e treinamento de sistemas — e desenvolvo interfaces web com Vue.js, Nuxt.js e JavaScript.
 
-###
+📍 Curitiba, PR · Aberto a oportunidades em Curitiba, Joinville, Itajaí e remoto
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/luiz-eduardo-de-sousa-4951a1184/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="luizsousacarvalho1910@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
-  </a>
-  <a href="https://www.instagram.com/luizeduardos.c/#" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  </a>
-</div>
+## 🛠️ Tecnologias
 
-###
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Nuxt.js](https://img.shields.io/badge/Nuxt.js-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=00DC82)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logo=microsoft&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=Luiz-Eduardo-Sousa&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-</div>
+## 📌 Projetos em destaque
 
-###
+- **[luiz-portfolio](https://github.com/Luiz-Eduardo-Sousa/luiz-portfolio)** — portfólio pessoal em Vue.js
+- **[make-your-burger](https://github.com/Luiz-Eduardo-Sousa/make-your-burger)** — sistema de pedidos em Vue.js, com gerenciamento de pedidos
+- **[api-cadastro-php](https://github.com/Luiz-Eduardo-Sousa/api-cadastro-php)** — back-end de cadastro de usuários
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luiz-Eduardo-Sousa/Luiz-Eduardo-Sousa/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luiz-Eduardo-Sousa/Luiz-Eduardo-Sousa/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Luiz-Eduardo-Sousa/Luiz-Eduardo-Sousa/output/pacman-contribution-graph.svg">
-</picture>
+## 📫 Contato
 
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Luiz-Eduardo-Sousa.Luiz-Eduardo-Sousa&"  />
-</div>
-
-###
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luiz-eduardo-de-sousa/)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luizcwbeduardo@outlook.com)
